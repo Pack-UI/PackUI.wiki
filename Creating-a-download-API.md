@@ -20,7 +20,7 @@ You can validate your response by checking your json against [this](https://raw.
   "color": "#A62587",
   "creationDate": "1656341297",
   "lastUpdate": "1684091748",
-  "tags": ["Example", "Casual"]
+  "tags": ["Example", "Casual"],
   "cover": "https://cdn.discordapp.com/icons/1024941834373439509/ed7750aa1d562c5437ba83ffda484048.webp",
   "icon": "https://cdn.discordapp.com/icons/1024941834373439509/ed7750aa1d562c5437ba83ffda484048.webp",
   "songs": [
